@@ -12,3 +12,7 @@ coverage
 
 # playwright
 playwright-report
+
+# Nx cache and workspace data (Nx 17+)
+.nx/cache
+.nx/workspace-data

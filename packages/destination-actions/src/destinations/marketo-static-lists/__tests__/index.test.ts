@@ -98,8 +98,8 @@ describe('Marketo Static Lists', () => {
           ]
         })
 
-      nock(`${apiEndpoint} /rest/asset/v1/staticLists.json`)
-        .post(/.*/)
+      nock(apiEndpoint)
+        .post(/\/rest\/asset\/v1\/staticLists\.json/)
         .reply(200, {
           success: false,
           errors: [
