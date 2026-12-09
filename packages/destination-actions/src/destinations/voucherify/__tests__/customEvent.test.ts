@@ -19,8 +19,6 @@ describe('Voucherify', () => {
         secretKey: 'voucherifySecretKey',
         customURL: 'wrongURL.com'
       }
-      nock(wrongSettings.customURL).post('/event-processing').reply(200)
-
       const testEvent = createTestEvent({
         event: 'Test Track Event',
         type: 'track',
